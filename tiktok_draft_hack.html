@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>System Scan In Progress</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+color: #fff;
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+padding: 20px;
+overflow-x: hidden;
+}
+.container {
+max-width: 800px;
+width: 100%;
+background: rgba(0, 0, 0, 0.7);
+border-radius: 15px;
+overflow: hidden;
+box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+.header {
+background: linear-gradient(90deg, #ff0080, #8000ff);
+padding: 20px;
+text-align: center;
+position: relative;
+}
+h1 {
+font-size: 28px;
+text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+.terminal {
+padding: 25px;
+font-family: 'Courier New', monospace;
+background-color: #000;
+color: #0f0;
+height: 300px;
+overflow-y: auto;
+border-left: 3px solid #ff0080;
+border-right: 3px solid #ff0080;
+}
+.terminal-line {
+margin-bottom: 15px;
+display: flex;
+}
+.prompt {
+color: #ff0080;
+margin-right: 10px;
+}
+.cmd {
+animation: blink 0.7s infinite;
+}
+@keyframes blink {
+0% { opacity: 1; }
+50% { opacity: 0; }
+100% { opacity: 1; }
+}
+.progress-container {
+padding: 20px;
+background: #111;
+text-align: center;
+}
+.progress-text {
+margin-bottom: 10px;
+color: #ff0080;
+font-size: 18px;
+}
+.progress-bar {
+height: 30px;
+background-color: #222;
+border-radius: 15px;
+overflow: hidden;
+border: 2px solid #ff0080;
+}
+.progress {
+height: 100%;
+width: 0%;
+background: linear-gradient(90deg, #ff0080, #8000ff);
+animation: progress 8s linear forwards;
+}
+@keyframes progress {
+0% { width: 0%; }
+100% { width: 100%; }
+}
+.result {
+display: none;
+text-align: center;
+padding: 40px 20px;
+background: linear-gradient(135deg, #ff0080, #8000ff);
+}
+.heart {
+color: #fff;
+font-size: 60px;
+margin-bottom: 20px;
+animation: heartbeat 1.2s infinite;
+text-shadow: 0 0 20px rgba(255, 0, 0, 0.7);
+}
+@keyframes heartbeat {
+0% { transform: scale(1); }
+25% { transform: scale(1.1); }
+50% { transform: scale(1); }
+75% { transform: scale(1.1); }
+100% { transform: scale(1); }
+}
+.message {
+font-size: 28px;
+margin-bottom: 20px;
+text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+.flirt {
+font-size: 20px;
+margin-bottom: 15px;
+max-width: 600px;
+margin-left: auto;
+margin-right: auto;
+}
+.signature {
+margin-top: 30px;
+font-style: italic;
+color: rgba(255, 255, 255, 0.8);
+}
+.warning {
+text-align: center;
+padding: 15px;
+background: #000;
+color: #ffcc00;
+font-size: 14px;
+border-top: 2px solid #ff0080;
+}
+.fire {
+position: fixed;
+bottom: 0;
+left: 0;
+width: 100%;
+height: 100px;
+background: linear-gradient(to top, rgba(255,0,0,0.7), transparent);
+pointer-events: none;
+z-index: -1;
+}
+.stars {
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+pointer-events: none;
+z-index: -1;
+}
+.star {
+position: absolute;
+background: #fff;
+border-radius: 50%;
+animation: twinkle linear infinite;
+}
+@keyframes twinkle {
+0% { opacity: 0; }
+50% { opacity: 1; }
+100% { opacity: 0; }
+}
+.hacker-icon {
+text-align: center;
+font-size: 50px;
+color: #ff0080;
+margin: 20px 0;
+animation: rotate 4s infinite linear;
+}
+@keyframes rotate {
+0% { transform: rotate(0deg); }
+100% { transform: rotate(360deg); }
+}
+@media (max-width: 600px) {
+h1 {
+font-size: 22px;
+}
+.message {
+font-size: 24px;
+}
+.flirt {
+font-size: 18px;
+}
+.terminal {
+height: 250px;
+}
+}
+</style>
+</head>
+<body>
+<div class="stars" id="stars"></div>
+<div class="fire"></div>
+<div class="container">
+<div class="header">
+<h1><i class="fas fa-shield-alt"></i> SECURE SYSTEM SCAN <i class="fas fa-shield-alt"></i></h1>
+</div>
+<div class="hacker-icon">
+<i class="fas fa-user-secret"></i>
+</div>
+<div class="terminal">
+<div class="terminal-line">
+<span class="prompt">> </span>
+<span>Initializing system scan protocol...</span>
+</div>
+<div class="terminal-line">
+<span class="prompt">> </span>
+<span>Searching for TikTok API vulnerabilities...</span>
+</div>
+<div class="terminal-line">
+<span class="prompt">> </span>
+<span>Bypassing security protocols... <span class="complete">DONE</span></span>
+</div>
+<div class="terminal-line">
+<span class="prompt">> </span>
+<span>Accessing draft storage...</span>
+</div>
+<div class="terminal-line">
+<span class="prompt">> </span>
+<span>Firewall bypassed. Encryption cracked...</span>
+</div>
+<div class="terminal-line">
+<span class="prompt">> </span>
+<span>Drafts located. Preparing extraction...</span>
+</div>
+<div class="terminal-line">
+<span class="prompt">> </span>
+<span class="cmd">_</span>
+</div>
+</div>
+<div class="progress-container">
+<div class="progress-text">EXTRACTION PROGRESS:</div>
+<div class="progress-bar">
+<div class="progress"></div>
+</div>
+</div>
+<div class="result" id="result">
+<div class="heart">❤️</div>
+<div class="message">ACCESS GRANTED... TO MY HEART</div>
+<div class="flirt">But I don't need to hack your account...</div>
+<div class="flirt">Your beauty already hacked my heart! 🔥</div>
+<div class="flirt">Those drafts are too powerful! 😍</div>
+<div class="signature">- Just kidding, you're absolutely amazing!</div>
+</div>
+<div class="warning">
+<i class="fas fa-exclamation-triangle"></i> WARNING: This is a joke! No actual hacking occurred. Your account is safe.
+</div>
+</div>
+
+<script>
+// Create stars for background
+const starsContainer = document.getElementById('stars');
+for (let i = 0; i < 100; i++) {
+const star = document.createElement('div');
+star.classList.add('star');
+star.style.width = Math.random() * 3 + 'px';
+star.style.height = star.style.width;
+star.style.left = Math.random() * 100 + '%';
+star.style.top = Math.random() * 100 + '%';
+star.style.animationDuration = Math.random() * 3 + 2 + 's';
+star.style.animationDelay = Math.random() * 5 + 's';
+starsContainer.appendChild(star);
+}
+// Add more terminal lines during the "hacking" process
+setTimeout(() => {
+const terminal = document.querySelector('.terminal');
+const line = document.createElement('div');
+line.className = 'terminal-line';
+line.innerHTML = '<span class="prompt">> </span><span>Decrypting content... <span class="complete">SUCCESS</span></span>';
+terminal.appendChild(line);
+terminal.scrollTop = terminal.scrollHeight;
+}, 2000);
+setTimeout(() => {
+const terminal = document.querySelector('.terminal');
+const line = document.createElement('div');
+line.className = 'terminal-line';
+line.innerHTML = '<span class="prompt">> </span><span>Firewall detected... deploying countermeasures</span>';
+terminal.appendChild(line);
+terminal.scrollTop = terminal.scrollHeight;
+}, 4000);
+setTimeout(() => {
+const terminal = document.querySelector('.terminal');
+const line = document.createElement('div');
+line.className = 'terminal-line';
+line.innerHTML = '<span class="prompt">> </span><span>Extracting data... almost there</span>';
+terminal.appendChild(line);
+terminal.scrollTop = terminal.scrollHeight;
+}, 6000);
+// Show the result after the progress bar completes
+setTimeout(() => {
+document.getElementById('result').style.display = 'block';
+}, 8500);
+</script>
+</body>
+</html>
